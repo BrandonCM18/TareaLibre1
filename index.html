@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Cine y Series</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Blog de Cine y Series</h1>
+    <nav>
+      <button onclick="mostrarLista('peliculas')">Películas</button>
+      <button onclick="mostrarLista('series')">Series</button>
+    </nav>
+    <input type="text" id="buscador" placeholder="Buscar..." onkeyup="filtrar()">
+    <button id="modo" class="boton-modo">🌙</button>
+  </header>
+
+  <main>
+    <section id="contenedor"></section>
+  </main>
+
+  <footer>
+    <p>Blog de Cine y Series - Tarea Libre 01 🍿</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="cerrar">&times;</span>
+        <h3 id="modal-titulo"></h3>
+        <p id="modal-descripcion"></p>
+        <p><b>Genero:</b> <span id="modal-genero"></span></p>
+        <p><b>Año:</b> <span id="modal-anio"></span></p>
+        <p><b>Director:</b> <span id="modal-director"></span></p>
+        <p><b>Rating:</b> <span id="modal-rating"></span></p>
+    </div>
+</div>
+</html>
